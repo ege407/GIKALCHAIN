@@ -1,0 +1,6 @@
+{
+  "name": "GikalChain",
+  "description": "A cryptographically secure academic record ledger (Blockchain) for tracking student achievements, participation, and application outcomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
